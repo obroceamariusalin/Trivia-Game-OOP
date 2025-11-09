@@ -1,0 +1,3 @@
+1.Functii de baza:citirea datelor, logica jocului si calculul scorului.
+2.Functionalitati de imbunatatire:amestecarea intrebarilor la fiecare rulare, selectarea numarului de intrebari, pauza dupa fiecare intrebare.
+3.functii avansate:sistem high score(clasament), filtrarea intrebarilor pe categorii(domeniu), optiune ajutatoare unica(50-50), sistem de timp pentru fiecare intrebare, intrebari pe categorii de dificultate.

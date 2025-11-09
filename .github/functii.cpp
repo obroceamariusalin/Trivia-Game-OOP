@@ -3,9 +3,16 @@
 
 using namespace std;
 
-vector<intrebare> citire_intrebari(const string& nume_fisier)
+void Intrebare::afiseazaIntrebarea() const {
+    cout << "Intrebare: " << text_intrebare << endl;
+    cout << "A. " << optiune_A << endl;
+    cout << "B. " << optiune_B << endl;
+    cout << "C. " << optiune_C << endl;
+}
+
+vector<Intrebare> citire_intrebari(const string& nume_fisier)
 {
-    vector<intrebare> intrebari;
+    vector<Intrebare> intrebari;
     ifstream fisier(nume_fisier);
     if (!fisier.is_open()) {
         cerr << "Eroare la deschiderea fisierului: " << nume_fisier << endl;
@@ -15,16 +22,16 @@ vector<intrebare> citire_intrebari(const string& nume_fisier)
     intrebare q;
     string linie;
     
-    while(getline(fisier, q.text_intrebare)&&
-          getline(fisier, q.optiune_A) &&
-          getline(fisier, q.optiune_B) &&
-          getline(fisier, q.optiune_C) &&
+    while(getline(fisier, q.setText())&&
+          getline(fisier, q.setOptiuneaA()) &&
+          getline(fisier, q.setOptiuneaB()) &&
+          getline(fisier, q.setOptiuneaC()) &&
           getline(fisier, linie))
           {
             if (!linie.empty()) {
-                q.raspuns_corect = toupper(static_cast<unsigned char>(linie[0]));
+               q.SetRaspunsCorect(linie[0]);
             } else {
-                    q.raspuns_corect = ' ';
+                    q.setRaspuns_corect(' ');
                 }
                 intrebari.push_back(q);
             }
@@ -33,7 +40,7 @@ vector<intrebare> citire_intrebari(const string& nume_fisier)
           
 }
 
-void joaca_intrebari(const vector<intrebare>& intrebari) 
+void joaca_intrebari(const vector<Intrebare>& intrebari) 
 {
     if (intrebari.empty()) {
         cout << "Nu exista intrebari disponibile." << endl;
@@ -46,10 +53,7 @@ void joaca_intrebari(const vector<intrebare>& intrebari)
     cout << "--- A inceput jocul Trivia! ---" << endl;
 
     for(const auto& q : intrebari) {
-        cout<< "Intrebare: " << q.text_intrebare << endl;
-        cout<< "A. " << q.optiune_A << endl;
-        cout<< "B. " << q.optiune_B << endl;
-        cout<< "C. " << q.optiune_C << endl;
+        q.afiseazaIntrebarea();
         cout<< "Introdu raspunsul tau (A, B, C): ";
         if(!(cin >> raspuns_jucator)) {
             cout << "Eroare la citire.Iesire din joc." << endl; 
@@ -63,10 +67,9 @@ void joaca_intrebari(const vector<intrebare>& intrebari)
             cout << "Raspuns corect!" << "\n\n";
             scor++;
         } else {
-            cout << "Raspuns gresit! Raspunsul corect era: " << "\n\n" << q.raspuns_corect << endl;
-        }
+            cout << "Raspuns gresit! Raspunsul corect era: " << q.raspuns_corect << "\n\n"; }
     }
 
-    cout << "--- Jocul de Trivia s-a incheiat! ---" << endl;
+    cout << "--- Jocul de Trivia s-a incheiat! ---" << "\n\n" << endl;
     cout << "Scorul tau final este: " << scor << " din " << intrebari.size() << endl;
 }
