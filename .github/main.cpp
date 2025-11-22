@@ -1,8 +1,7 @@
-#include "functii.h"
-using namespace std;
+#include "meniu.h"
 
 int main() {
-    vector<intrebare> intrebari = citire_intrebari("input.txt");
-    joaca_intrebari(intrebari);
+    Meniu m;
+    m.start();
     return 0;
 }

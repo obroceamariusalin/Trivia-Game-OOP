@@ -1,0 +1,84 @@
+MULTIPLA
+Care este capitala Frantei?
+Geografie
+1
+Paris
+Londra
+Berlin
+Roma
+A
+MULTIPLA
+Ce planeta e numita Planeta Rosie?
+Stiinta
+2
+Venus
+Marte
+Jupiter
+Saturn
+B
+MULTIPLA
+Cine a pictat Mona Lisa?
+Cultura
+2
+Van Gogh
+Leonardo da Vinci
+Picasso
+Michelangelo
+B
+MULTIPLA
+Cate continente are Pamantul?
+Geografie
+1
+5
+6
+7
+8
+C
+MULTIPLA
+Care element are simbolul chimic O?
+Chimie
+1
+Aur
+Osmium
+Oxigen
+Argint
+C
+MULTIPLA
+Ce animal este cunoscut ca „regele junglei”?
+Biologie
+1
+Leu
+Tigru
+Elefant
+Ghepard
+A
+MULTIPLA
+Cine a inventat becul?
+Istorie
+2
+Edison
+Tesla
+Newton
+Bell
+A
+
+TEXT
+Ce capitala are Romania?
+Geografie
+1
+Bucuresti
+TEXT
+Cum se numeste forta care ne tine pe Pamant?
+Stiinta
+2
+Gravitate
+TEXT
+Care este limba oficiala in Spania?
+Cultura
+1
+Spaniola
+TEXT
+Cum se numeste cel mai lung fluviu din lume?
+Geografie
+2
+Amazon

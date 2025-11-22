@@ -1,3 +1,51 @@
-1.Functii de baza:citirea datelor, logica jocului si calculul scorului.
-2.Functionalitati de imbunatatire:amestecarea intrebarilor la fiecare rulare, selectarea numarului de intrebari, pauza dupa fiecare intrebare.
-3.functii avansate:sistem high score(clasament), filtrarea intrebarilor pe categorii(domeniu), optiune ajutatoare unica(50-50), sistem de timp pentru fiecare intrebare, intrebari pe categorii de dificultate.
+Plan de Funcționalități al Proiectului Trivia
+
+Acest document schițează obiectivele funcționale principale ale aplicației Trivia Game, organizate pe module logice și etape de dezvoltare.
+
+I. Miezul Programului (Funcționalități de Bază)
+Aceste funcții formează fundația pe care se construiește jocul.
+
+ Citirea și Pregătirea Datelor
+Descriere și Scop: Încarcă toate întrebările, opțiunile de răspuns, răspunsul corect, categoria și nivelul de dificultate dintr-un fișier text extern. Aceste date sunt apoi stocate în memoria programului sub formă de obiecte gata de utilizare.
+
+ Logica Centrală a Jocului
+Descriere și Scop: Gestionează sesiunea de joc. Aceasta presupune afișarea întrebărilor, preluarea și validarea răspunsului utilizatorului și controlul trecerii de la o întrebare la alta.
+
+ Calculul Scorul Final
+Descriere și Scop: La sfârșitul sesiunii, funcția centralizează punctajul. Scorul este ajustat automat în funcție de nivelul de dificultate al fiecărei întrebări, oferind mai multe puncte pentru răspunsurile corecte la întrebările grele.
+
+II. Modulul de Conținut (Tipuri de Întrebări)
+Acest modul asigură diversitatea întrebărilor, esențială pentru abordarea bazată pe clase (POO).
+
+ Răspunsuri Multiple (A, B, C)
+Descriere și Scop: Implementarea standard a întrebărilor de tip grilă, unde jucătorul alege una dintre opțiunile predefinite.
+
+ Răspuns Fix/Text
+Descriere și Scop: Permite introducerea întrebărilor care necesită un răspuns scurt, exact, tastat direct de utilizator (ex: nume, an, capitală).
+
+III. Modulul de Personalizare și Rejucabilitate (UX)
+Aceste funcționalități îmbunătățesc experiența utilizatorului și durata de viață a jocului.
+
+ Amestecarea Întrebărilor
+Descriere și Scop: Asigură că ordinea întrebărilor este complet aleatorie la fiecare nouă rulare a jocului, îmbunătățind rejucabilitatea.
+
+ Selectarea Numărului de Întrebări
+Descriere și Scop: Oferă jucătorului controlul asupra duratei jocului, permițându-i să aleagă să răspundă doar la un subset de întrebări disponibile.
+
+ Filtrare pe Categorii (Domenii)
+Descriere și Scop: Permite utilizatorului să aleagă să joace un set de întrebări dintr-un domeniu specific (ex: Știință, Geografie), restrângând conținutul jocului.
+
+ Nivele de Dificultate
+Descriere și Scop: Clasificarea fiecărui item (Ușor, Mediu, Greu) permite jocului să ofere punctaje diferențiate și, eventual, să filtreze sesiunea după un anumit nivel.
+
+IV. Modulul Avansat (Sistem și Administrare)
+Aceste obiective introduc funcționalități complexe la nivel de sistem.
+
+ Sistem High Score (Clasament)
+Descriere și Scop: Funcționalitate de persistență a datelor. Salvează scorurile mari și numele utilizatorilor într-un fișier separat, pentru a putea afișa un clasament permanent.
+
+ Opțiune Ajutătoare Unică (50/50)
+Descriere și Scop: Oferă un avantaj strategic, permițând jucătorului să elimine două opțiuni greșite o singură dată pe parcursul sesiunii de joc.
+
+ Autentificare (User și Administrator)
+Descriere și Scop: Implementează un sistem de login. Diferențiază utilizatorii în funcție de rol, oferind acces la Panoul de Administrare (pentru modificarea/adăugarea întrebărilor) sau la modulul de Jucător (acces la joc).

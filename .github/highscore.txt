@@ -1,0 +1,9 @@
+test8 9
+test6 4
+test5 1
+test7 1
+test7 1
+mariustest1 0
+user 0
+test2 0
+test3 0
