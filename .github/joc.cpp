@@ -2,6 +2,9 @@
 #include <iostream>
 #include <string>
 #include <limits>
+#include <algorithm> 
+#include <random>    
+#include <chrono>    
 using namespace std;
 
 Joc::Joc() {
@@ -10,7 +13,10 @@ Joc::Joc() {
 
 void Joc::setIntrebari(const vector<Intrebare*>& lista) {
     intrebariSelectate = lista;
+    unsigned seed = std::chrono::system_clock::now().time_since_epoch().count();
+    shuffle(intrebariSelectate.begin(), intrebariSelectate.end(), std::default_random_engine(seed));
 }
+
 void Joc::incepe() {
     scor = 0;
     cin.ignore(numeric_limits<streamsize>::max(), '\n');

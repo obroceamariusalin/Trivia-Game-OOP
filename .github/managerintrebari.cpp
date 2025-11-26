@@ -16,7 +16,7 @@ while (fin >> tip) {
 fin.ignore();
 
 
-if (tip == "MULTIPLA") {
+if (tip == "MULTI") {
 string e, c, d, A, B, C, D;
 char x;
 getline(fin, e);
