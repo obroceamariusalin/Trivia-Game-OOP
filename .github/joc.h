@@ -9,10 +9,13 @@ class Joc {
 private:
     vector<Intrebare*> intrebariSelectate;
     int scor;
+    int vieti;
+    bool esteSupravietuire;
 
 public:
     Joc();
     void setIntrebari(const vector<Intrebare*>& lista);
+    void setModSupravietuire(bool activ);
     void incepe();
     int getScor() const;
 };

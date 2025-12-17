@@ -38,6 +38,9 @@ Descriere și Scop: Permite utilizatorului să aleagă să joace un set de într
  Nivele de Dificultate
 Descriere și Scop: Clasificarea fiecărui item (Ușor, Mediu, Greu) permite jocului să ofere punctaje diferențiate și, eventual, să filtreze sesiunea după un anumit nivel.
 
+ Modul de Supraviețuire (Sistem de Vieți)
+Descriere și Scop: Introduce o condiție de înfrângere. Jucătorul primește un număr limitat de vieți ( 3 ) la începutul sesiunii. Fiecare răspuns greșit scade o viață. Dacă numărul de vieți ajunge la zero, jocul se termină prematur ("Game Over"), indiferent de câte întrebări au mai rămas.
+
 IV. Modulul Avansat (Sistem și Administrare)
 Aceste obiective introduc funcționalități complexe la nivel de sistem.
 

@@ -6,12 +6,21 @@
 #include <algorithm>
 #include "intrebareMultipla.h"
 #include "intrebareText.h"
+#include <set>
 using namespace std;
 
 
 class ManagerIntrebari {
 public:
 vector<Intrebare*> lista;
+vector<string> getCategoriiUnice() {
+    set<string> categorii; 
+    for (auto q : lista) {
+        categorii.insert(q->getCategorie());
+    }
+    vector<string> rezultat(categorii.begin(), categorii.end());
+    return rezultat;
+}
 
 
 ~ManagerIntrebari();

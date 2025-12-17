@@ -1,4 +1,4 @@
-MULTIPLA
+MULTI
 Care este capitala Frantei?
 Geografie
 1
@@ -7,7 +7,7 @@ Londra
 Berlin
 Roma
 A
-MULTIPLA
+MULTI
 Ce planeta e numita Planeta Rosie?
 Stiinta
 2
@@ -16,7 +16,7 @@ Marte
 Jupiter
 Saturn
 B
-MULTIPLA
+MULTI
 Cine a pictat Mona Lisa?
 Cultura
 2
@@ -25,7 +25,7 @@ Leonardo da Vinci
 Picasso
 Michelangelo
 B
-MULTIPLA
+MULTI
 Cate continente are Pamantul?
 Geografie
 1
@@ -34,7 +34,7 @@ Geografie
 7
 8
 C
-MULTIPLA
+MULTI
 Care element are simbolul chimic O?
 Chimie
 1
@@ -43,7 +43,7 @@ Osmium
 Oxigen
 Argint
 C
-MULTIPLA
+MULTI
 Ce animal este cunoscut ca „regele junglei”?
 Biologie
 1
@@ -52,26 +52,11 @@ Tigru
 Elefant
 Ghepard
 A
-MULTIPLA
-Cine a inventat becul?
-Istorie
-2
-Edison
-Tesla
-Newton
-Bell
-A
-
 TEXT
 Ce capitala are Romania?
 Geografie
 1
 Bucuresti
-TEXT
-Cum se numeste forta care ne tine pe Pamant?
-Stiinta
-2
-Gravitate
 TEXT
 Care este limba oficiala in Spania?
 Cultura
