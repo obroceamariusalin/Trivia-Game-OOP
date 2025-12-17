@@ -1,5 +1,4 @@
 test8 9
-test2611 6
 test6 4
 test26111 4
 testintrebarilimitate 4
@@ -8,3 +7,7 @@ test12dec3 2
 test5 1
 test7 1
 test7 1
+mariustest1 0
+user 0
+test2 0
+test3 0

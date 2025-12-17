@@ -13,14 +13,11 @@ Joc::Joc() {
     esteSupravietuire = false;
 }
 
-void Joc::setIntrebari(const vector<Intrebare*>& lista) {
-    intrebariSelectate = lista;
-    unsigned seed = std::chrono::system_clock::now().time_since_epoch().count();
-    shuffle(intrebariSelectate.begin(), intrebariSelectate.end(), std::default_random_engine(seed));
-}
+
 void Joc::setModSupravietuire(bool activ) {
     esteSupravietuire = activ;
 }
+
 
 void Joc::incepe() {
     scor = 0;
