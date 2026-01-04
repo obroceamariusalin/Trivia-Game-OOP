@@ -51,4 +51,16 @@ Descriere și Scop: Funcționalitate de persistență a datelor. Salvează scoru
 Descriere și Scop: Oferă un avantaj strategic, permițând jucătorului să elimine două opțiuni greșite o singură dată pe parcursul sesiunii de joc.
 
  Autentificare (User și Administrator)
-Descriere și Scop: Implementează un sistem de login. Diferențiază utilizatorii în funcție de rol, oferind acces la Panoul de Administrare (pentru modificarea/adăugarea întrebărilor) sau la modulul de Jucător (acces la joc).
+Descriere si Scop: Implementează un sistem de login. Diferențiază utilizatorii în funcție de rol, oferind acces la Panoul de Administrare (pentru modificarea/adăugarea întrebărilor) sau la modulul de Jucător (acces la joc).
+
+ Profil Jucator avansat (Level & XP)
+ Descriere si scop:Implementeaza un sistem de retinere a progresului utilizatorului pe nivele, unde se stocheaza cate meciuri jucate are si cate puncte aculumate are(pentru a avansa la nivelul urmator utilizatorul are nevoie de 100 xp).
+
+ Sistem de Cronometru (Time Attack)
+Descriere si scop: Adăugarea unei limite de timp (ex: 15 secunde) per întrebare. Lipsa unui răspuns în timpul alocat duce la pierderea punctelor sau a unei vieți.
+
+ Opțiuni Ajutătoare (Jokers)
+Descriere si scop: Implementarea opțiunilor strategice limitate, precum "50/50" (elimină 2 variante greșite la grilă) sau "Skip" (sare peste întrebare fără depunctare).
+
+ Raport Final Detaliat (Review)
+Descriere si scop: Afișarea la finalul jocului a unei liste cu întrebările greșite, răspunsul dat de jucător și răspunsul corect, pentru a facilita învățarea.
