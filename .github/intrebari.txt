@@ -67,3 +67,198 @@ Cum se numeste cel mai lung fluviu din lume?
 Geografie
 2
 Amazon
+MULTI
+Cine a fondat compania Microsoft?
+Informatica
+1
+Steve Jobs
+Bill Gates
+Elon Musk
+Mark Zuckerberg
+B
+MULTI
+In ce an a cazut Zidul Berlinului?
+Istorie
+2
+1989
+1991
+1975
+1999
+A
+MULTI
+Care este cel mai rapid animal terestru?
+Biologie
+1
+Leul
+Calul
+Ghepardul
+Iepurele
+C
+MULTI
+Cati jucatori sunt intr-o echipa de fotbal pe teren?
+Sport
+1
+10
+11
+12
+9
+B
+MULTI
+Cine a scris poezia „Luceafarul”?
+Literatura
+1
+Ion Creanga
+George Bacovia
+Mihai Eminescu
+Liviu Rebreanu
+C
+MULTI
+Ce limbaj de programare este folosit pentru acest joc?
+Informatica
+1
+Java
+Python
+C++
+C#
+C
+MULTI
+Care este cea mai mare planeta din Sistemul Solar?
+Stiinta
+2
+Pamant
+Marte
+Jupiter
+Saturn
+C
+TEXT
+Cati biti are un byte?
+Informatica
+1
+8
+TEXT
+In ce an a inceput Primul Razboi Mondial?
+Istorie
+2
+1914
+TEXT
+Cine a castigat Cupa Mondiala la fotbal in 2022?
+Sport
+2
+Argentina
+TEXT
+Cum se numeste procesul prin care plantele isi prepara hrana?
+Biologie
+2
+Fotosinteza
+TEXT
+MULTI
+Care este cel mai inalt munte din lume?
+Geografie
+1
+K2
+Mont Blanc
+Everest
+Moldoveanu
+C
+MULTI
+Ce organ pompeaza sangele in corp?
+Biologie
+1
+Plamanii
+Inima
+Ficatul
+Rinichii
+B
+MULTI
+Cine a scris romanul „Ion”?
+Literatura
+2
+Liviu Rebreanu
+Mihai Eminescu
+Ion Creanga
+George Cosbuc
+A
+MULTI
+Ce prescurtare are unitatea centrala a unui PC?
+Informatica
+1
+USB
+RAM
+CPU
+SSD
+C
+MULTI
+In ce an a avut loc Marea Unire de la Alba Iulia?
+Istorie
+2
+1859
+1918
+1945
+1989
+B
+MULTI
+Cate laturi are un triunghi?
+Stiinta
+1
+3
+4
+5
+2
+A
+MULTI
+Care este simbolul chimic al Aurului?
+Chimie
+2
+Ag
+Au
+Fe
+Cu
+B
+MULTI
+Cine este considerat „Regele Fotbalului” in Brazilia?
+Sport
+1
+Messi
+Ronaldo
+Pele
+Maradona
+C
+MULTI
+Ce premiu se acorda pentru excelenta in film?
+Cultura
+1
+Grammy
+Oscar
+Nobel
+Pulitzer
+B
+TEXT
+Ce tasta apesi pentru a da Refresh la o pagina?
+Informatica
+1
+F5
+TEXT
+Cine a fost primul om care a pasit pe Luna?
+Stiinta
+2
+Neil Armstrong
+TEXT
+Cate picioare are un paianjen?
+Biologie
+1
+8
+TEXT
+Cum se numeste capitala Italiei?
+Geografie
+1
+Roma
+TEXT
+Cine a scris „Amintiri din copilarie”?
+Literatura
+1
+Ion Creanga
+TEXT
+Ce substanta chimica are formula H2O?
+Chimie
+1
+Apa
