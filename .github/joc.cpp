@@ -13,6 +13,16 @@ Joc::Joc() {
     esteSupravietuire = false;
 }
 
+void Joc::setIntrebari(const vector<Intrebare*>& lista) {
+    // 1. Copiem lista primită în variabila clasei
+    intrebariSelectate = lista;
+
+    // 2. Generăm un număr aleatoriu bazat pe timp
+    unsigned seed = std::chrono::system_clock::now().time_since_epoch().count();
+
+    // 3. Amestecăm lista internă
+    shuffle(intrebariSelectate.begin(), intrebariSelectate.end(), default_random_engine(seed));
+} 
 
 void Joc::setModSupravietuire(bool activ) {
     esteSupravietuire = activ;

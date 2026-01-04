@@ -9,7 +9,7 @@ IntrebareText::IntrebareText(string e, string cat, string dif, string r)
     : Intrebare(e, cat, dif), raspunsCorect(r) {}
 
 void IntrebareText::afiseaza() {
-    cout << enunt << "\nRaspuns: ";
+    cout << enunt << endl;
 }
 
 bool IntrebareText::verificaRaspuns(string r) {

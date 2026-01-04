@@ -4,6 +4,8 @@
 #include <algorithm>
 #include <random>
 #include <chrono>
+#include <vector>
+#include "ProfilJucator.h"
 using namespace std;
 
 void Meniu::start() {
@@ -30,7 +32,8 @@ void Meniu::start() {
             string numeUser;
             cout << "Introdu numele: ";
             cin >> numeUser;
-
+            ProfilJucator profil(numeUser); 
+            profil.afiseazaStats(); 
             manager.incarca("intrebari.txt");
             vector<Intrebare*> listaDeJoc = manager.getLista(); 
 
@@ -92,6 +95,9 @@ void Meniu::start() {
             joc.incepe();
 
             cout << "Scor final: " << joc.getScor() << endl;
+            profil.adaugaExperienta(joc.getScor()); 
+            profil.salveaza(); 
+            profil.afiseazaStats();
             hs.adauga(numeUser, joc.getScor());
         }
        else if (opt == 2) {
