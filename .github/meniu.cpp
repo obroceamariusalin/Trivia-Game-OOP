@@ -87,7 +87,7 @@ void Meniu::start() {
                 }
             }
             else if (mod == 4) {
-                // === SUPRAVIEȚUIRE ===
+                // SUPRAVIETUIRE
                 joc.setModSupravietuire(true);
             }
 
@@ -118,7 +118,7 @@ void Meniu::start() {
                 cin >> o;
 
                 if (o == 1) {
-                    // --- ADĂUGARE ÎNTREBARE ---
+                    // --- ADAUGARE INTREBARE ---
                     int tip;
                     cout << "Tip intrebare (1 - Grila, 2 - Text): ";
                     cin >> tip;
@@ -152,7 +152,7 @@ void Meniu::start() {
                     cout << "Intrebare adaugata si salvata cu succes!\n";
                 }
                 else if (o == 2) {
-                    // --- ȘTERGERE ÎNTREBARE ---
+                    // --- STERGERE INTREBARE ---
                     const auto& lista = manager.getLista();
                     if (lista.empty()) {
                         cout << "Nu exista intrebari de sters.\n";
@@ -171,7 +171,7 @@ void Meniu::start() {
                         if (indexStergere > 0 && indexStergere <= lista.size()) {
                             manager.stergeIntrebare(indexStergere - 1);
                             manager.salveaza("intrebari.txt");
-                            cout << "Intrebare stersa si fisier actualizat!\n";
+                            cout << "Intrebare stearsa si fisier actualizat!\n";
                         } else {
                             cout << "Anulare stergere.\n";
                         }

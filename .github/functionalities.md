@@ -17,13 +17,13 @@ Descriere și Scop: La sfârșitul sesiunii, funcția centralizează punctajul. 
 II. Modulul de Conținut (Tipuri de Întrebări)
 Acest modul asigură diversitatea întrebărilor, esențială pentru abordarea bazată pe clase (POO).
 
- Răspunsuri Multiple (A, B, C)
+ Răspunsuri Multiple (A, B, C, D)
 Descriere și Scop: Implementarea standard a întrebărilor de tip grilă, unde jucătorul alege una dintre opțiunile predefinite.
 
  Răspuns Fix/Text
 Descriere și Scop: Permite introducerea întrebărilor care necesită un răspuns scurt, exact, tastat direct de utilizator (ex: nume, an, capitală).
 
-III. Modulul de Personalizare și Rejucabilitate (UX)
+III. Modulul de Personalizare și Rejucabilitate 
 Aceste funcționalități îmbunătățesc experiența utilizatorului și durata de viață a jocului.
 
  Amestecarea Întrebărilor
@@ -46,9 +46,6 @@ Aceste obiective introduc funcționalități complexe la nivel de sistem.
 
  Sistem High Score (Clasament)
 Descriere și Scop: Funcționalitate de persistență a datelor. Salvează scorurile mari și numele utilizatorilor într-un fișier separat, pentru a putea afișa un clasament permanent.
-
- Opțiune Ajutătoare Unică (50/50)
-Descriere și Scop: Oferă un avantaj strategic, permițând jucătorului să elimine două opțiuni greșite o singură dată pe parcursul sesiunii de joc.
 
  Autentificare (User și Administrator)
 Descriere si Scop: Implementează un sistem de login. Diferențiază utilizatorii în funcție de rol, oferind acces la Panoul de Administrare (pentru modificarea/adăugarea întrebărilor) sau la modulul de Jucător (acces la joc).

@@ -44,7 +44,7 @@ Oxigen
 Argint
 C
 MULTI
-Ce animal este cunoscut ca „regele junglei”?
+Ce animal este cunoscut ca "regele junglei"?
 Biologie
 1
 Leu
@@ -150,7 +150,6 @@ Cum se numeste procesul prin care plantele isi prepara hrana?
 Biologie
 2
 Fotosinteza
-TEXT
 MULTI
 Care este cel mai inalt munte din lume?
 Geografie
@@ -170,7 +169,7 @@ Ficatul
 Rinichii
 B
 MULTI
-Cine a scris romanul „Ion”?
+Cine a scris romanul "Ion"?
 Literatura
 2
 Liviu Rebreanu
@@ -215,7 +214,7 @@ Fe
 Cu
 B
 MULTI
-Cine este considerat „Regele Fotbalului” in Brazilia?
+Cine este considerat "Regele Fotbalului" in Brazilia?
 Sport
 1
 Messi
@@ -238,11 +237,6 @@ Informatica
 1
 F5
 TEXT
-Cine a fost primul om care a pasit pe Luna?
-Stiinta
-2
-Neil Armstrong
-TEXT
 Cate picioare are un paianjen?
 Biologie
 1
@@ -253,7 +247,7 @@ Geografie
 1
 Roma
 TEXT
-Cine a scris „Amintiri din copilarie”?
+Cine a scris "Amintiri din copilarie"?
 Literatura
 1
 Ion Creanga
@@ -262,3 +256,8 @@ Ce substanta chimica are formula H2O?
 Chimie
 1
 Apa
+TEXT
+Cine a castigat balonul de aur la fotbal in anul 2025?
+Sport
+1
+Ousmane Dembele
