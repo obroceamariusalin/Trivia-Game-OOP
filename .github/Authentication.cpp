@@ -1,8 +1,8 @@
-#include "Autentificare.h"
+#include "Authentication.h"
 #include <iostream>
 using namespace std;
 
-bool Autentificare::loginAdmin() {
+bool Authentication::loginAdmin() {
     string user, pass;
     cout << "User: ";
     cin >> user;

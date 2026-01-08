@@ -1,24 +1,24 @@
-#include "IntrebareText.h"
+#include "TextQuestion.h"
 #include <iostream>
 #include <algorithm>
 using namespace std;
 
-IntrebareText::IntrebareText() {}
+TextQuestion::TextQuestion() {}
 
-IntrebareText::IntrebareText(string e, string cat, string dif, string r)
-    : Intrebare(e, cat, dif), raspunsCorect(r) {}
+TextQuestion::TextQuestion(string e, string cat, string dif, string r)
+    : Question(e, cat, dif), raspunsCorect(r) {}
 
-void IntrebareText::afiseaza() {
+void TextQuestion::afiseaza() {
     cout << enunt << endl;
 }
 
-bool IntrebareText::verificaRaspuns(string r) {
+bool TextQuestion::verificaRaspuns(string r) {
     transform(r.begin(), r.end(), r.begin(), ::tolower);
     string aux = raspunsCorect;
     transform(aux.begin(), aux.end(), aux.begin(), ::tolower);
     return r == aux;
 }
 
-string IntrebareText::serializeaza() {
+string TextQuestion::serializeaza() {
     return "TEXT\n" + enunt + "\n" + categorie + "\n" + dificultate + "\n" + raspunsCorect + "\n";
 }

@@ -1,5 +1,5 @@
-#ifndef PROFILJUCATOR_H
-#define PROFILJUCATOR_H
+#ifndef PLAYERPROFILE_H
+#define PLAYERPROFILE_H
 
 #include <string>
 #include <iostream>
@@ -7,7 +7,7 @@
 #include <vector>
 using namespace std;
 
-class ProfilJucator {
+class PlayerProfile {
 private:
     string nume;
     int xpTotal;     
@@ -17,7 +17,7 @@ private:
     void calculeazaNivel(); 
 
 public:
-    ProfilJucator(string n); 
+    PlayerProfile(string n); 
 
     void adaugaExperienta(int puncteNoi); 
     void afiseazaStats(); 

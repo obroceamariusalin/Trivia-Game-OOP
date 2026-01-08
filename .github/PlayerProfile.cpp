@@ -1,7 +1,7 @@
-#include "ProfilJucator.h"
+#include "PlayerProfile.h"
 #include <sstream>
 
-ProfilJucator::ProfilJucator(string n) {
+PlayerProfile::PlayerProfile(string n) {
     nume = n;
     xpTotal = 0;
     meciuriJucate = 0;
@@ -23,11 +23,11 @@ ProfilJucator::ProfilJucator(string n) {
     fin.close();
 }
 
-void ProfilJucator::calculeazaNivel() {
+void PlayerProfile::calculeazaNivel() {
     nivel = 1 + (xpTotal / 100);
 }
 
-void ProfilJucator::adaugaExperienta(int puncteNoi) {
+void PlayerProfile::adaugaExperienta(int puncteNoi) {
     int nivelVechi = nivel;
     xpTotal += puncteNoi;
     meciuriJucate++;
@@ -38,7 +38,7 @@ void ProfilJucator::adaugaExperienta(int puncteNoi) {
     }
 }
 
-void ProfilJucator::afiseazaStats() {
+void PlayerProfile::afiseazaStats() {
     cout << "\n==============================\n";
     cout << "PROFIL JUCATOR: " << nume << endl;
     cout << "Nivel: " << nivel << endl;
@@ -47,7 +47,7 @@ void ProfilJucator::afiseazaStats() {
     cout << "==============================\n";
 }
 
-void ProfilJucator::salveaza() {
+void PlayerProfile::salveaza() {
     vector<string> date;
     ifstream fin("jucatori.txt");
     string linie;

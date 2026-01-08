@@ -1,11 +1,11 @@
-#ifndef INTREBARE_H
-#define INTREBARE_H
+#ifndef QUESTION_H
+#define QUESTION_H
 #include <string>
 #include <iostream>
 using namespace std;
 
 
-class Intrebare {
+class Question {
 protected:
 string enunt;
 string categorie;
@@ -13,9 +13,9 @@ string dificultate;
 
 
 public:
-Intrebare();
-Intrebare(string e, string c, string d);
-virtual ~Intrebare();
+Question();
+Question(string e, string c, string d);
+virtual ~Question();
 
 
 string getCategorie();

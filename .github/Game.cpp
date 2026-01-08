@@ -1,4 +1,4 @@
-#include "joc.h"
+#include "Game.h"
 #include <iostream>
 #include <string>
 #include <limits>
@@ -7,24 +7,24 @@
 #include <chrono>    
 using namespace std;
 
-Joc::Joc() {
+Game::Game() {
     scor = 0;
     vieti = 3;
     esteSupravietuire = false;
 }
 
-void Joc::setIntrebari(const vector<Intrebare*>& lista) {
+void Game::setIntrebari(const vector<Question*>& lista) {
     intrebariSelectate = lista;
     unsigned seed = std::chrono::system_clock::now().time_since_epoch().count();
     shuffle(intrebariSelectate.begin(), intrebariSelectate.end(), default_random_engine(seed));
 } 
 
-void Joc::setModSupravietuire(bool activ) {
+void Game::setModSupravietuire(bool activ) {
     esteSupravietuire = activ;
 }
 
 
-void Joc::incepe() {
+void Game::incepe() {
     scor = 0;
     vieti = 3;
     cin.ignore(numeric_limits<streamsize>::max(), '\n');
@@ -69,6 +69,6 @@ if(esteSupravietuire) {
 }
 
 
-int Joc::getScor() const {
+int Game::getScor() const {
     return scor;
 }

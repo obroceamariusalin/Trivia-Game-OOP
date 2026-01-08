@@ -53,11 +53,6 @@ Elefant
 Ghepard
 A
 TEXT
-Ce capitala are Romania?
-Geografie
-1
-Bucuresti
-TEXT
 Care este limba oficiala in Spania?
 Cultura
 1
@@ -261,3 +256,8 @@ Cine a castigat balonul de aur la fotbal in anul 2025?
 Sport
 1
 Ousmane Dembele
+TEXT
+Care este capitala Romaniei?
+Geografie
+1
+Bucuresti

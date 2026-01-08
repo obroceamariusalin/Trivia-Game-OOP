@@ -1,20 +1,20 @@
-#ifndef JOC_H
-#define JOC_H
+#ifndef GAME_H
+#define GAME_H
 
 #include <vector>
-#include "Intrebare.h"
+#include "Question.h"
 using namespace std;
 
-class Joc {
+class Game {
 private:
-    vector<Intrebare*> intrebariSelectate;
+    vector<Question*> intrebariSelectate;
     int scor;
     int vieti;
     bool esteSupravietuire;
 
 public:
-    Joc();
-    void setIntrebari(const vector<Intrebare*>& lista);
+    Game();
+    void setIntrebari(const vector<Question*>& lista);
     void setModSupravietuire(bool activ);
     void incepe();
     int getScor() const;

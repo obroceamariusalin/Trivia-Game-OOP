@@ -1,10 +1,10 @@
-#ifndef AUTENTIFICARE_H
-#define AUTENTIFICARE_H
+#ifndef AUTHENTICATION_H
+#define AUTHENTICATION_H
 
 #include <string>
 using namespace std;
 
-class Autentificare {
+class Authentication {
 public:
     bool loginAdmin();
 };

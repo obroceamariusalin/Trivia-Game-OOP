@@ -1,18 +1,18 @@
-#ifndef MANAGERINTREBARI_H
-#define MANAGERINTREBARI_H
+#ifndef QUESTION_MANAGER_H
+#define QUESTION_MANAGER_H
 #include <vector>
 #include <fstream>
 #include <iostream>
 #include <algorithm>
-#include "intrebareMultipla.h"
-#include "intrebareText.h"
+#include "MultipleChoiceQuestion.h"
+#include "TextQuestion.h"
 #include <set>
 using namespace std;
 
 
-class ManagerIntrebari {
+class QuestionManager {
 public:
-vector<Intrebare*> lista;
+vector<Question*> lista;
 vector<string> getCategoriiUnice() {
     set<string> categorii; 
     for (auto q : lista) {
@@ -23,14 +23,14 @@ vector<string> getCategoriiUnice() {
 }
 
 
-~ManagerIntrebari();
+~QuestionManager();
 
 
 void incarca(string fisier);
 void salveaza(string fisier);
-const vector<Intrebare*>& getLista() const { return lista; }
+const vector<Question*>& getLista() const { return lista; }
 
-void adaugaIntrebare(Intrebare* q);
+void adaugaIntrebare(Question* q);
 void stergeIntrebare(int index);
 };
 

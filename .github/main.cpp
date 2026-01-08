@@ -1,7 +1,7 @@
-#include "meniu.h"
+#include "Menu.h"
 
 int main() {
-    Meniu m;
+    Menu m;
     m.start();
     return 0;
 }

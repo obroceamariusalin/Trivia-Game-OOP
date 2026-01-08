@@ -1,20 +1,20 @@
-#include "meniu.h"
+#include "Menu.h"
 #include <iostream>
 #include <limits>
 #include <algorithm>
 #include <random>
 #include <chrono>
 #include <vector>
-#include "ProfilJucator.h"
+#include "PlayerProfile.h"
 using namespace std;
 
-void Meniu::start() {
-    Autentificare auth;
+void Menu::start() {
+    Authentication auth;
     HighScore hs; 
 
     while (true) {
-        ManagerIntrebari manager;
-        Joc joc;
+        QuestionManager manager;
+        Game joc;
 
         int opt;
         cout << "\n=== MENIU PRINCIPAL ===\n";
@@ -32,10 +32,10 @@ void Meniu::start() {
             string numeUser;
             cout << "Introdu numele: ";
             cin >> numeUser;
-            ProfilJucator profil(numeUser); 
+            PlayerProfile profil(numeUser); 
             profil.afiseazaStats(); 
             manager.incarca("intrebari.txt");
-            vector<Intrebare*> listaDeJoc = manager.getLista(); 
+            vector<Question*> listaDeJoc = manager.getLista(); 
 
             cout << "\n--- Alege Modul --- \n";
             cout << "1. Toate intrebarile\n";
@@ -75,7 +75,7 @@ void Meniu::start() {
                 if (index > 0 && index <= categorii.size()) {
                     string categoriaAleasa = categorii[index - 1]; 
 
-                    vector<Intrebare*> listaFiltrata;
+                    vector<Question*> listaFiltrata;
                     for (auto q : listaDeJoc) {
                         if (q->getCategorie() == categoriaAleasa) {
                             listaFiltrata.push_back(q);
@@ -139,12 +139,12 @@ void Meniu::start() {
                         cout << "Raspuns corect (A/B/C/D): "; cin >> corect;
                         
                         
-                        manager.adaugaIntrebare(new IntrebareMultipla(enunt, cat, dif, a, b, c, d, corect));
+                        manager.adaugaIntrebare(new MultipleChoiceQuestion(enunt, cat, dif, a, b, c, d, corect));
                     }
                     else if (tip == 2) {
                         string rasp;
                         cout << "Raspuns corect: "; getline(cin, rasp);
-                        manager.adaugaIntrebare(new IntrebareText(enunt, cat, dif, rasp));
+                        manager.adaugaIntrebare(new TextQuestion(enunt, cat, dif, rasp));
                     }
 
     
